@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image:url('images/whatzappboss.gif');
+    background-size:100% 100%;
+    background-repeat: repeat-y;
+    background-attachment: fixed;
+    height:auto;
+    width:auto;
+}
+
+.whatzappbosslogo {
+    background-color: #0c0c13;
+    background-size: 100%;
+    background-repeat: repeat-y;
+    background-attachment: fixed;
+    width:100%;
+    display: flex;
+    justify-content: center;
+}
+
+.thebosstext {
+
+    color:green;
+    background: #0c0c13;
+    background-size: 100%;
+    background-attachment: fixed;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.topnav {
+  background-color: #0c0c13;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+}
+
+.topnav a {
+  color:green;
+  padding: 1% 1%;
+  text-decoration: none;
+} 
+
+.solidsnake{
+
+  display: flex;
+  align-items: center;
+  height: 1%;
+  width: 1%;
+
+}
